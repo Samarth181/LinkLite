@@ -1,0 +1,15 @@
+﻿.auth {
+  max-width: 400px;
+  margin: 56px auto;
+}
+
+.auth .btn-primary {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.auth .muted {
+  margin: 16px 0 0;
+  text-align: center;
+  font-size: 14px;
+}
